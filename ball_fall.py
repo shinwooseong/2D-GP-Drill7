@@ -18,6 +18,23 @@ def handle_events():
 
 
 open_canvas()
+
+
+def reset_world():
+    pass
+
+
+
+def update_world():
+    pass
+
+
+def render_world():
+    pass
+
+
+
+
 reset_world()
 while running:
     handle_events()
