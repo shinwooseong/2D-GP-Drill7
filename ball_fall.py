@@ -27,7 +27,8 @@ class Ball:
         self.y = 599
         self.image = load_image('ball21x21.png')
 
-
+    def update(self):
+        self.y -= 10
 
     def draw(self):
         self.image.draw(self.x, self.y)
