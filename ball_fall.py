@@ -31,7 +31,7 @@ class Ball:
 
 
     def update(self):
-        self.y -= 10
+        self.y -= random.randint(2,22)
 
     def draw(self):
         self.image.draw(self.x, self.y)
