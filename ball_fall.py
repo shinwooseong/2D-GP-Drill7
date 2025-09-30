@@ -17,13 +17,14 @@ class Ball:
     def __init__(self):
         self.x = random.randint(40, 760)
         self.y = 599
+        self.speed = 5
         ball_images = ['ball21x21.png', 'ball41x41.png']
         index = random.randint(0,1)
         self.image = load_image(ball_images[index])
 
 
     def update(self):
-        self.y -= random.randint(2,10)
+        self.y -= self.speed
         if self.y <= 62:
             self.y = 62
 
