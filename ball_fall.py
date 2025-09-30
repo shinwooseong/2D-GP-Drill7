@@ -21,7 +21,11 @@ open_canvas()
 
 
 def reset_world():
-    pass
+    global running
+
+    running = True;
+
+    grass =Grass();
 
 
 
