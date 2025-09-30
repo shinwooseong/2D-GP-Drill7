@@ -30,15 +30,22 @@ def reset_world():
     running = True;
 
     grass = Grass()
+    bundle = [Ball() for _ in range(20)]
+
 
 def update_world():
     grass.update()
+    for ball in bundle:
+        ball.update()
     pass
 
 
 def render_world():
     clear_canvas()
     grass.draw()
+    for ball in bundle:
+        ball.draw()
+
     update_canvas()
     pass
 
