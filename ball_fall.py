@@ -17,7 +17,7 @@ class Ball:
     def __init__(self):
         self.x = random.randint(20, 780)
         self.y = 599
-        self.speed = random.randint(4,17)
+        self.speed = random.randint(5,30)
         ball_images = ['ball21x21.png', 'ball41x41.png']
         index = random.randint(0,1)
         self.image = load_image(ball_images[index])
