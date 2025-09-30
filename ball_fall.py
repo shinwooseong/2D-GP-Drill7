@@ -9,7 +9,6 @@ import random
 
 
 
-open_canvas()
 
 
 class Grass:
@@ -26,18 +25,21 @@ class Grass:
 
 def reset_world():
     global running
+    global grass
 
     running = True;
 
-    grass =Grass();
-
-
+    grass = Grass()
 
 def update_world():
+    grass.update()
     pass
 
 
 def render_world():
+    clear_canvas()
+    grass.draw()
+    update_canvas()
     pass
 
 
@@ -53,7 +55,7 @@ def handle_events():
 
 
 
-
+open_canvas()
 reset_world()
 while running:
     handle_events()
