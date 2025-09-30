@@ -25,7 +25,8 @@ class Ball:
     def __init__(self):
         self.x = random.randint(40, 760)
         self.y = 599
-        self.image = load_image('ball21x21.png')
+        ball_images = load_image['ball21x21.png', 'ball41x41.png']
+
 
     def update(self):
         self.y -= 10
