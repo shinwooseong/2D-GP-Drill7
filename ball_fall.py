@@ -31,7 +31,9 @@ class Ball:
 
 
     def update(self):
-        self.y -= random.randint(2,22)
+        self.y -= random.randint(2,10)
+        if self.y <= 62:
+            self.y = 62
 
     def draw(self):
         self.image.draw(self.x, self.y)
