@@ -21,11 +21,15 @@ class Grass:
     def update(self):
         pass
 
+class Ball:
+        pass
+
 
 
 def reset_world():
     global running
     global grass
+    global bundle
 
     running = True;
 
