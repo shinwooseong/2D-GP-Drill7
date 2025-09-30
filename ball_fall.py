@@ -24,8 +24,13 @@ class Grass:
 class Ball:
     def __init__(self):
         self.x = random.randint(40, 760)
+        self.y = 599
         self.image = load_image('ball21x21.png')
 
+
+
+    def draw(self):
+        self.image.draw(self.x, self.y)
         pass
 
 
